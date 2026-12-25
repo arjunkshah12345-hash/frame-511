@@ -53,3 +53,4 @@ footer{background:var(--night);color:var(--pale);padding:2.2rem var(--gut)}foote
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:52rem){.flash svg text,#fold text{font-size:24px}#barcode text{font-size:19px}}
 @media(min-width:36rem) and (max-width:52rem){.flash svg text,#fold text{font-size:18px}#barcode text{font-size:16px}}
+@media(max-width:40rem){table{min-width:0;font-size:.95rem}th,td{padding-right:.6rem}caption{max-width:calc(100vw - 2*var(--gut))}tr>:nth-child(2){display:none}#barcode text{font-size:26px}}
