@@ -1,0 +1,52 @@
+\documentclass[RNAAS]{aastex631}
+\begin{document}
+\title{Seven Published Chandra Fast X-ray Transient Candidates Affected by Detector Artifacts}
+\author{Arjun Shah}
+\affiliation{Independent researcher}
+\email{arjunkshah21@gmail.com}
+\begin{abstract}
+Searches of the Chandra archive for fast X-ray transients can be contaminated by detector events confined to one CCD row in one readout. I tested the 931 candidates of \citet{SL26} that carry no artifact or data-quality flag other than proximity to the start or end of an observation, and eight candidates of \citet{QV23}. XRT~161125 from the latter, and XT~160625, XT~161125 and XT~181213b from the former, are explained by horizontal streak noise on the ACIS-S4 chip. XT~061120 is partly so. XT~071113 and XT~080114 are single-row events on other chips. I recommend a same-frame, same-row test in future searches.
+\end{abstract}
+\keywords{X-ray transient sources (1852) --- X-ray detectors (1815) --- Astronomy data analysis (1858)}
+
+\section{Method}
+ACIS-S4 (CCD 8) shows streaks: several events in one row during one readout frame, attributed to a flaw in the serial readout \citep{H00}. They differ from the readout trails of bright sources. The CIAO tool \texttt{destreak} flags them, but archive processing did not filter them out of the level-2 file for ObsID 19310, where the tool flags several hundred further S4 events. I used public level-2 event files at 0.3--7 keV and flagged any set of three or more events sharing a CCD, node, frame and row. I fixed this rule after examining XRT~161125 and before applying it to the other events. I also ran \texttt{destreak} (CIAO 4.19, default settings, filtering on) and compared aperture counts with the local background.
+
+\section{Results}
+Table~\ref{t} gives the counts. Among the 931 catalog events, 4 of 6 on S4 are dominated or heavily affected by same-row events, against 2 of 925 on all other chips.
+
+The burst of XT~160625 is 19 photons in one 3.1~s frame, spread over seven rows. A genuine compact flash could trigger the row rule by chance ($p\simeq0.02$ for a Gaussian of the observed width), so the drop in counts after \texttt{destreak} is not decisive for this event. The detector columns are more telling. S4 streaks repeat at the same columns in different observations. I built a column template for each event from the streaks in four \emph{other} observations. I counted photons in the burst frames and near each event in column. All 19 photons of XT~160625 fall on the top quartile of template columns, against a mean of 5.2 and a maximum of 15 when the columns are shifted by 1--30 pixels either way. The equivalent figures are 21 of 22 photons for XRT~161125, 15 of 15 for XT~161125 and 9 of 9 for XT~181213b. An astrophysical source would not select these columns. A real burst on the same chip shows the contrast: XRT~200515 \citep{D25} placed 32 photons in one frame (ObsID 23022), spread over 27 rows with at most two in any row.
+
+XT~071113 and XT~080114 are not on S4. In a single frame each has 13 events in one row, spanning about 80 columns. No point source produces an image one pixel high and 80 wide. I have not established the mechanism, which could be a cosmic ray.
+
+\begin{deluxetable}{lrlcc}
+\tablecaption{Aperture counts versus expected background (0.3--7 keV, $12''$ radius)\label{t}}
+\tablehead{\colhead{Event} & \colhead{ObsID} & \colhead{CCD} & \colhead{Before} & \colhead{After \texttt{destreak}}}
+\startdata
+XRT 161125\tablenotemark{a} & 19310 & 8 & 19 / 2.0 & 3 / 1.5 \\
+XT 160625 & 18131 & 8 & 21 / 2.7 & 4 / 1.9 \\
+XT 161125\tablenotemark{b} & 19310 & 8 & 18 / 2.4 & 3 / 1.7 \\
+XT 181213b & 21990 & 8 & 12 / 2.0 & 3 / 1.1 \\
+XT 061120 & 7921 & 8 & 236 / 120 & 133 / 100 \\
+XT 071113 & 8129 & 2 & 13 / 2.1 & 5 / 2.1 \\
+XT 080114\tablenotemark{c} & 9380 & 0 & 13 / 3.0 & 6 / 3.0 \\
+\enddata
+\tablenotetext{a}{From \citet{QV23}; the others are from \citet{SL26}.}
+\tablenotetext{b}{A different sky position from XRT~161125.}
+\tablenotetext{c}{$6\farcs1$ radius; ``after'' uses the row rule, not \texttt{destreak}.}
+\end{deluxetable}
+
+\section{Discussion}
+\citet{SL26} considered a detector origin unlikely for XT~160625, one of four events they highlight with $T_{90}=0$~s. The other three show no same-row events. A weak excess remains at XT~061120 ($p\simeq8\times10^{-4}$, before allowing for the number of events tested). The other seven candidates of \citet{QV23} that I tested contain no same-row events. The effect is therefore small for both samples, but it matters for the shortest and softest events. Future searches should run \texttt{destreak} with filtering on S4 and apply a same-row test on every chip.
+
+
+\begin{acknowledgments}
+This research used data from the Chandra Data Archive and CIAO software provided by the Chandra X-ray Center. The analysis code and the text of this note were produced with an AI assistant (Claude, Anthropic). Code and data: \url{https://github.com/arjunkshah12345-hash/frame-511}.
+\end{acknowledgments}
+\begin{thebibliography}{}
+\bibitem[Dillmann et al.(2025)]{D25} Dillmann, S., et al. 2025, MNRAS, 537, 931
+\bibitem[Houck(2000)]{H00} Houck, J. 2000, Removing Streaks from ACIS-S4, CXC Memorandum, \url{https://space.mit.edu/ASC/docs/s4_streak_algorithm_000801.pdf}
+\bibitem[Quirola-V\'asquez et al.(2023)]{QV23} Quirola-V\'asquez, J., et al. 2023, A\&A, 675, A44
+\bibitem[Saathoff \& Larsson(2026)]{SL26} Saathoff, I., \& Larsson, J. 2026, A\&A, 708, A308
+\end{thebibliography}
+\end{document}
