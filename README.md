@@ -1,5 +1,7 @@
 # Frame 511
 
+[![Frame 511: two flashes, six false alarms](site/assets/og.png)](https://arjunkshah12345-hash.github.io/frame-511/)
+
 A re-check of brief X-ray flashes in the public Chandra archive.
 
 **Website:** https://arjunkshah12345-hash.github.io/frame-511/ · **Research note:** [note/note.pdf](note/note.pdf)
@@ -26,6 +28,7 @@ pip install -r requirements.txt
 python3 verify/verify_xray.py     # downloads about 110 MB from the Chandra archive
 python3 verify/verify_wd1603.py   # downloads ZTF photometry from IRSA
 python3 verify/export_site.py     # rebuilds the website's figure data
+python3 verify/render_fields.py   # redraws the website's X-ray pictures
 ```
 
 These scripts share no code with the search. Saved results are in `verify/*.json`.
@@ -46,4 +49,4 @@ These scripts share no code with the search. Saved results are in `verify/*.json
 
 ## Credit
 
-Arjun Shah, independent researcher. Analysis, code and text were produced with an AI assistant (Claude). Data: Chandra Data Archive, ZTF/IRSA, TESS/MAST. Code is MIT licensed; the Archivo font is under the SIL Open Font License.
+Arjun Shah, independent researcher. Analysis, code and text were produced with an AI assistant (Claude). Data: Chandra Data Archive, ZTF/IRSA, TESS/MAST. Code is MIT licensed; photographs are by NASA; the Schibsted Grotesk font is under the SIL Open Font License.
