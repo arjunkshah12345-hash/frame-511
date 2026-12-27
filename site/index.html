@@ -10,70 +10,72 @@
 <meta property="og:image" content="https://arjunkshah12345-hash.github.io/frame-511/assets/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c3d7e8">
+<meta name="theme-color" content="#050607">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?3">
+<link rel="preload" href="assets/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="brand" href="#main" aria-label="Frame 511, top of page"><svg class="mark" viewBox="0 0 30 18" aria-hidden="true"></svg><span>Frame 511</span></a>
-  <nav aria-label="Sections"><a href="#new">New flashes</a><a href="#false">False flashes</a><a href="#star">A star’s clock</a><a href="#check">Check it</a></nav>
-</header>
-
 <main id="main">
 <section class="hero">
-  <h1>Two new X-ray flash candidates. Six false ones.</h1>
-  <p class="lede">NASA’s Chandra telescope records X-rays one photon at a time. I searched about 7,700 of its observations for brief flashes, then checked whether published ones were really in the sky.</p>
-  <div class="quiz" id="quiz">
-    <p class="ask" id="ask">Each plate is one three-second image. One caught a real flash in the sky; the other is camera noise. Pick the real one.</p>
-    <div class="pair">
-      <button class="plate" data-k="noise" aria-describedby="ask"><span class="sr">Plate A: 19 photons, in short horizontal runs</span><svg viewBox="-48 -48 96 96" aria-hidden="true"></svg><span class="cap">Plate A</span></button>
-      <button class="plate" data-k="real" aria-describedby="ask"><span class="sr">Plate B: 32 photons, in a loose round cluster</span><svg viewBox="-48 -48 96 96" aria-hidden="true"></svg><span class="cap">Plate B</span></button>
-    </div>
-    <p class="verdict" role="status" aria-live="polite">Each dot is one photon, drawn where it hit the detector.</p>
+  <picture><source media="(max-width:760px)" srcset="assets/deploy_s.webp"><img class="ship" src="assets/deploy.webp" width="1920" height="1920" alt="The Chandra X-ray telescope, wrapped in silver foil, standing upright in the open payload bay of Space Shuttle Columbia with the Earth behind it" fetchpriority="high"></picture>
+  <header class="top">
+    <a class="brand" href="#main"><img src="assets/mark.svg" width="32" height="32" alt=""><span>Frame 511</span></a>
+    <nav aria-label="Sections"><a href="#new">Two flashes</a><a href="#false">Six false alarms</a><a href="#star">A star’s clock</a><a href="#check">Check it</a></nav>
+  </header>
+  <div class="say">
+    <h1>Two flashes. <br>Six false alarms.</h1>
+    <p>I searched about 7,700 observations from NASA’s Chandra X-ray telescope. Two unreported flashes turned up. Six published ones turned out to be camera noise.</p>
+    <a class="btn" href="#quiz">Can you spot the real one?</a>
   </div>
+  <p class="credit">Chandra leaving Space Shuttle Columbia, 23 July 1999. Photo: NASA</p>
 </section>
 
-<section class="sky" id="new">
-  <div class="wrap">
-    <h2>Two flashes I can’t find reported anywhere</h2>
-    <p class="intro">Both lasted under an hour, came from a spot with no known X-ray source, and were gone when Chandra looked again hours later. They are candidates: nobody has yet identified what produced them.</p>
-    <article class="flash" data-name="XRT 250408">
-      <h3>XRT 250408</h3>
-      <figure><svg role="img" aria-label="Photon arrival times for XRT 250408. Almost all 42 photons arrive between 4,800 and 6,300 seconds."></svg><figcaption>Every photon within 12″ of the position, by arrival time</figcaption></figure>
-      <dl>
-        <div><dt>Began</dt><dd>8 April 2025, 23:24 UTC</dd></div>
-        <div><dt>Signal</dt><dd>37 photons in 27 minutes; 0.7 expected from background</dd></div>
-        <div><dt>Position (J2000)</dt><dd>12:50:58.1 −06:34:08, within about 1.5″</dd></div>
-        <div><dt>Before and after</dt><dd>Nothing 12 hours earlier, or 10 and 21 hours later</dd></div>
-        <div><dt>Chandra ObsID</dt><dd>30892</dd></div>
-      </dl>
-    </article>
-    <article class="flash" data-name="XRT 221220">
-      <h3>XRT 221220</h3>
-      <figure><svg role="img" aria-label="Photon arrival times for XRT 221220. Most of the 47 photons arrive in the first 3,300 seconds."></svg><figcaption>Every photon within 12″ of the position, by arrival time</figcaption></figure>
-      <dl>
-        <div><dt>Seen</dt><dd>20 December 2022; it may have begun before the observation did</dd></div>
-        <div><dt>Signal</dt><dd>39 photons in 55 minutes; 1.5 expected from background</dd></div>
-        <div><dt>Position (J2000)</dt><dd>22:15:16.5 +37:07:17, within about 2″</dd></div>
-        <div><dt>Before and after</dt><dd>Nothing six hours later</dd></div>
-        <div><dt>Chandra ObsID</dt><dd>25452</dd></div>
-      </dl>
-    </article>
-    <div class="could">
-      <h3>What they could be</h3>
-      <p>Flashes like these have been linked to merging neutron stars, exploding stars and jets seen off to one side. A flare from a faint, distant dwarf star can look similar. The X-ray spectra are hard and there is no bright star at either position, which argues against a flare but doesn’t rule it out.</p>
-      <p>Deep optical imaging of each position is the next step. A similar event, XRT 191223, was <a href="https://arxiv.org/abs/2606.27048">reclassified as a stellar flare</a> that way in 2026.</p>
-    </div>
+<section class="quiz" id="quiz">
+  <div class="wrap qhead"><h2>One of these is real.</h2><p id="ask">Each picture is a single three-second X-ray image, and every light is one photon. One shows a burst in deep space. The other is a fault in the camera. Pick the real one.</p></div>
+  <div class="pair">
+    <button class="plate" data-k="noise" aria-describedby="ask"><img src="assets/quiz_a.webp" width="900" height="900" alt="First image: 19 photons, in short horizontal runs"><svg viewBox="-40 -40 80 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><span class="cap" data-after="Camera fault: XT 160625">This one</span></button>
+    <button class="plate" data-k="real" aria-describedby="ask"><img src="assets/quiz_b.webp" width="900" height="900" alt="Second image: 32 photons, in a loose round cluster"><span class="cap" data-after="Real: XRT 200515">This one</span></button>
   </div>
+  <p class="wrap verdict" role="status" aria-live="polite"></p>
+</section>
+
+<section class="new" id="new">
+  <div class="wrap lead"><h2>Two unreported flashes</h2><p>Both lasted under an hour, came from a spot with no known X-ray source, and were gone when Chandra looked again hours later. They are candidates: what produced them is still unknown.</p></div>
+
+  <article class="flash" data-name="XRT 250408">
+    <div class="pair">
+      <figure><img src="assets/a_on.webp" width="900" height="900" alt="X-ray image during the flash: a bright cluster of blue-white photons in the centre" loading="lazy"><figcaption>During the flash, 27 minutes</figcaption></figure>
+      <figure><img src="assets/a_off.webp" width="900" height="900" alt="The same patch of sky later: only scattered background photons" loading="lazy"><figcaption>Same spot 55 minutes later, same exposure</figcaption></figure>
+    </div>
+    <div class="wrap facts"><h3>XRT 250408</h3>
+      <figure class="time"><svg role="img" aria-label="Photon arrival times for XRT 250408. Almost all 42 photons arrive between 4,800 and 6,300 seconds."></svg><figcaption>When each photon arrived, within 12″ of the position</figcaption></figure>
+      <dl><div><dt>Began</dt><dd>8 April 2025, 23:24 UTC</dd></div><div><dt>Signal</dt><dd>37 photons in 27 minutes, where background predicts 0.7</dd></div><div><dt>Position (J2000)</dt><dd>12:50:58.1 −06:34:08, within about 1.5″</dd></div><div><dt>Before and after</dt><dd>Nothing 12 hours earlier, or 10 and 21 hours later</dd></div><div><dt>Chandra ObsID</dt><dd>30892</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="flash" data-name="XRT 221220">
+    <div class="mosaic">
+      <figure class="field"><img src="assets/field.webp" width="2000" height="2000" alt="The whole X-ray observation: two tilted strips of camera chips, with a galaxy cluster glowing in the upper strip and the flash as a small bright spot in the lower right strip" loading="lazy"><span class="ring" aria-hidden="true"></span><span class="tag">The flash</span><figcaption>The full observation. The large glow is hot gas around the galaxy NGC 7242.</figcaption></figure>
+      <figure><img src="assets/b_on.webp" width="900" height="900" alt="X-ray image during the flash: a bright cluster of photons in the centre" loading="lazy"><figcaption>During the flash, 55 minutes</figcaption></figure>
+      <figure><img src="assets/b_off.webp" width="900" height="900" alt="The same patch of sky later: only scattered background photons" loading="lazy"><figcaption>45 minutes after it faded</figcaption></figure>
+    </div>
+    <div class="wrap facts"><h3>XRT 221220</h3>
+      <figure class="time"><svg role="img" aria-label="Photon arrival times for XRT 221220. Most of the 47 photons arrive in the first 3,300 seconds."></svg><figcaption>When each photon arrived, within 12″ of the position</figcaption></figure>
+      <dl><div><dt>Seen</dt><dd>20 December 2022. It may have begun before the observation did</dd></div><div><dt>Signal</dt><dd>39 photons in 55 minutes, where background predicts 1.5</dd></div><div><dt>Position (J2000)</dt><dd>22:15:16.5 +37:07:17, within about 2″</dd></div><div><dt>Before and after</dt><dd>Nothing six hours later</dd></div><div><dt>Chandra ObsID</dt><dd>25452</dd></div></dl>
+    </div>
+  </article>
+
+  <div class="wrap split could"><h3>What they could be</h3><div>
+    <p>Flashes like these have been linked to merging neutron stars, exploding stars and jets seen off to one side. A flare from a faint, distant dwarf star can look similar. The X-ray spectra are hard and there is no bright star at either position, which argues against a flare but doesn’t rule it out.</p>
+    <p>Deep optical imaging of each position is the next step. A similar event, XRT 191223, was <a href="https://arxiv.org/abs/2606.27048">reclassified as a stellar flare</a> that way in 2026.</p>
+    <p class="key">In every X-ray picture here, colour is photon energy: gold is soft, white is medium, blue is hard.</p></div></div>
 </section>
 
 <section class="false" id="false">
   <div class="wrap">
-    <h2>Six published flashes that were the camera</h2>
-    <p class="intro">Chandra’s camera reads out a full image about every three seconds. Sometimes the electronics scatter false hits along a single row of pixels. A star or explosion makes a round blob; it can’t make a line one pixel tall.</p>
+    <div class="lead"><h2>Six false alarms, one pixel tall</h2><p>Chandra’s camera reads out a full image about every three seconds. Sometimes the electronics scatter false hits along a single row of pixels. A star or explosion makes a round blob; it can’t make a line one pixel tall.</p></div>
     <div class="rows" id="rows"></div>
     <div class="scroll" tabindex="0" role="region" aria-label="Table of affected events">
     <table>
@@ -91,35 +93,35 @@
     </table>
     </div>
     <p class="src"><i>a</i> <a href="https://arxiv.org/abs/2304.13795">Quirola-Vásquez et al. 2023</a>. <i>b</i> <a href="https://arxiv.org/abs/2603.21791">Saathoff &amp; Larsson 2026</a>. Both searches are careful work, and nearly everything in them passes this test: of 931 catalogue entries I checked, six were affected.</p>
-
-    <div class="bars">
+  </div>
+  <div class="bars">
+    <figure class="photo"><img src="assets/factory.webp" width="1306" height="1920" alt="Two technicians in clean suits look up at the finished Chandra telescope, wrapped in foil between yellow scaffolds" loading="lazy"><figcaption>Chandra before launch at TRW, California. Photo: NASA</figcaption></figure>
+    <div class="code">
       <h3>The giveaway is a barcode</h3>
-      <p>XT 160625 was the hardest to judge. All 19 of its burst photons arrived in one image, frame 511, spread over seven rows, and a real split-second flash could do that by luck about 2% of the time. But this noise favours certain columns of the chip. Four other observations, across 14 years, show the same columns. All 19 photons land on them. Slide the photons sideways and about five do.</p>
+      <p>XT 160625 was the hardest to judge. All 19 of its burst photons arrived in one image, frame 511, spread over seven rows, and a real split-second flash could do that by luck about 2% of the time.</p>
+      <p>But this noise favours certain columns of the chip. Four other observations, across 14 years, show the same columns. All 19 photons land on them. Slide the photons sideways and about five do.</p>
       <figure><svg id="barcode" role="img" aria-label="Column positions of streak noise in four observations from 2006 to 2020, with the 19 photons of XT 160625 below them lining up with the same columns."></svg>
-      <figcaption>Detector columns 560 to 620. Darker means more noise hits. Red: the photons of XT 160625.</figcaption></figure>
+      <figcaption>Detector columns 560 to 620. Darker means more noise hits. The dots are the photons of XT 160625.</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section class="star" id="star">
   <div class="wrap">
-    <h2>A white dwarf that keeps 19.27-hour time</h2>
-    <div class="cols">
-      <div>
-        <p>WD 1603+492 is a known magnetic white dwarf, the dense core left by a dead star. It brightens and fades by a few percent. A <a href="https://s3-eu-west-1.amazonaws.com/pstorage-leicester-213265548798/18273029/2013lawriekaphd.pdf">2013 thesis</a> put its cycle somewhere between 18 hours and 3.5 days.</p>
-        <p>Seven years of public survey images pin it to <strong>19.269 hours</strong>. NASA’s TESS satellite shows the same cycle independently, at 10 times the noise level. Rotation is the likely cause, though the data don’t prove it, and the true rotation period could be twice as long.</p>
-      </div>
-      <figure><svg id="fold" role="img" aria-label="Brightness of WD 1603+492 folded on the 19.27 hour cycle, repeating smoothly in green and red light."></svg><figcaption>Average brightness through the cycle, shown twice. Solid dots: green light. Open dots: red light.</figcaption></figure>
-    </div>
+    <h2>A dead star’s 19.27-hour clock</h2>
+    <figure><svg id="fold" role="img" aria-label="Brightness of WD 1603+492 folded on the 19.27 hour cycle, repeating smoothly in green and red light."></svg><figcaption>Average brightness of WD 1603+492 through its cycle, shown twice. Black: green light. Gold: red light.</figcaption></figure>
+    <div class="split"><p>WD 1603+492 is a known magnetic white dwarf, the dense core left by a dead star. It brightens and fades by a few percent. A <a href="https://s3-eu-west-1.amazonaws.com/pstorage-leicester-213265548798/18273029/2013lawriekaphd.pdf">2013 thesis</a> put its cycle somewhere between 18 hours and 3.5 days.</p>
+    <p>Seven years of public survey images pin it to 19.269 hours. NASA’s TESS satellite shows the same cycle independently, at 10 times the noise level. Rotation is the likely cause, though the data don’t prove it, and the true rotation period could be twice as long.</p></div>
   </div>
 </section>
 
 <section class="check" id="check">
+  <img class="adrift" src="assets/adrift.webp" width="1919" height="1832" alt="Chandra, small and alone against black space, shortly after its release" loading="lazy">
   <div class="wrap">
-    <h2>Check it yourself</h2>
-    <p class="intro">All the data are public. The verification scripts download the original files and recompute the headline numbers without using the code that found them.</p>
-    <p class="acts"><a class="btn" href="note.pdf">Read the research note (PDF)</a><a href="https://github.com/arjunkshah12345-hash/frame-511">Code and data on GitHub</a><a href="https://github.com/arjunkshah12345-hash/frame-511/issues">Report a problem</a></p>
-    <div class="cols limits">
+    <h2>Don’t take my word for it.</h2>
+    <p class="big">All the data are public. The scripts download the original files and recompute the headline numbers without using the code that found them.</p>
+    <p class="acts"><a class="btn" href="https://github.com/arjunkshah12345-hash/frame-511">Get the code and data</a><a href="note.pdf">Read the research note (PDF)</a><a href="https://github.com/arjunkshah12345-hash/frame-511/issues">Report a problem</a></p>
+    <div class="split">
       <div><h3>What passed</h3><ul>
         <li>The search recovered all seven published flashes it should have found, without being told where they were.</li>
         <li>With arrival times shuffled, nothing comparable scored above 16.4. The two new flashes score 42.6 and 28.9.</li>
@@ -133,8 +135,8 @@
       </ul></div>
     </div>
   </div>
+  <footer class="wrap"><p>Arjun Shah, independent researcher, December 2026. The analysis, code and this page were made with an AI assistant (Claude). Data: Chandra Data Archive, Zwicky Transient Facility, TESS. Photographs: NASA. Not affiliated with NASA or the Chandra X-ray Center.</p></footer>
 </section>
 </main>
-<footer><p>Arjun Shah, independent researcher, December 2026. The analysis, code and this page were made with an AI assistant (Claude). Data: Chandra Data Archive, Zwicky Transient Facility, TESS. Not affiliated with NASA or the Chandra X-ray Center.</p></footer>
-<script src="assets/data.js"></script><script src="assets/app.js?2"></script>
+<script src="assets/data.js"></script><script src="assets/app.js?6"></script>
 </body></html>
